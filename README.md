@@ -42,12 +42,20 @@ build.mjs / serve.mjs   构建脚本和本地预览服务器
 
 ## 部署
 
-把这个文件夹推到 GitHub，然后任选一种：
+当前使用 Cloudflare Workers 托管静态资源，并已连接 GitHub 仓库：
+
+- 构建命令：`npm run build`
+- 部署命令：`npx wrangler deploy`
+- 发布目录：`dist/`（由 `wrangler.jsonc` 配置）
+- 正式地址：https://monsteryme.com
+
+每次推送到 `main` 分支都会自动构建并部署。
+
+也可以部署到其他平台：
 
 | 平台 | 构建命令 | 输出目录 |
 |---|---|---|
 | Vercel | `npm run build` | `dist` |
-| Cloudflare Pages | `npm run build` | `dist` |
 | Netlify | `npm run build` | `dist` |
 
 部署好以后在平台里绑定你的域名，并把 `site.config.json` 里的 `url` 改成正式域名（会用于 sitemap 和分享链接）。
