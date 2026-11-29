@@ -1,0 +1,36 @@
+{
+  "siteName": "怪兽修心所",
+  "siteNameEn": "Monstery",
+  "url": "https://monsteryme.com",
+  "basePath": "",
+  "tagline": "和心里的小怪兽，慢慢和解",
+  "description": "怪兽修心所是一个关于反内耗、认知成长与自我疗愈的地方。我们不消灭怪兽，我们学着认识它、拥抱它，再和它慢慢和解。",
+  "author": {
+    "title": "关于所长",
+    "bio": "我曾是一名程序员，写了很多年代码。后来发现，人心比代码更难调试。于是开了这家修心所，用心理学认识自己，用 AI 做点温柔的小东西，把一路上遇见的怪兽都记录下来。",
+    "tag": "ENFP · 一个永远好奇的前程序员",
+    "avatar": ""
+  },
+  "social": [
+    { "name": "抖音", "url": "" },
+    { "name": "小红书", "url": "" },
+    { "name": "B 站", "url": "" },
+    { "name": "YouTube", "url": "" }
+  ],
+  "newsletter": {
+    "provider": "buttondown",
+    "username": "",
+    "title": "订阅《怪兽来信》",
+    "text": "新怪兽出没时，第一时间写信告诉你。"
+  },
+  "wechat": {
+    "title": "关注公众号",
+    "name": "",
+    "qr": ""
+  },
+  "analytics": {
+    "umamiSrc": "",
+    "umamiWebsiteId": "",
+    "baiduId": ""
+  }
+}

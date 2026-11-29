@@ -1,0 +1,15 @@
+{
+  "name": "monstery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "怪兽修心所 Monstery 官网：零依赖静态站点",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node serve.mjs --watch",
+    "preview": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

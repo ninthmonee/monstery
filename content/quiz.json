@@ -1,0 +1,95 @@
+{
+  "_说明": "每道题的每个选项指向一只怪兽（monster 填怪兽的 slug）。选项顺序在页面上会随机打乱。",
+  "questions": [
+    {
+      "q": "深夜躺在床上，你最常想的是？",
+      "options": [
+        { "text": "白天说过的某句话，是不是不太对", "monster": "neihao" },
+        { "text": "明天的事，准备得够不够完美", "monster": "wanmei" },
+        { "text": "别人最近好像都过得比我好", "monster": "bijiao" },
+        { "text": "爸妈说过的某句话又冒出来了", "monster": "fudu" }
+      ]
+    },
+    {
+      "q": "朋友临时找你帮忙，可你已经很累了：",
+      "options": [
+        { "text": "还是答应，拒绝会让我很不安", "monster": "taohao" },
+        { "text": "答应了，然后反复想自己是不是太没原则", "monster": "neihao" },
+        { "text": "想起小时候不帮忙就会被说", "monster": "fudu" },
+        { "text": "答应，而且一定要做得无可挑剔", "monster": "wanmei" }
+      ]
+    },
+    {
+      "q": "接到一个新任务，你的第一反应是：",
+      "options": [
+        { "text": "先去看看别人做得有多好", "monster": "bijiao" },
+        { "text": "一直拖着，因为还没想好怎么做到最好", "monster": "wanmei" },
+        { "text": "担心做不好会让大家失望", "monster": "taohao" },
+        { "text": "脑子里响起“你从小就粗心”", "monster": "fudu" }
+      ]
+    },
+    {
+      "q": "被领导或老师批评了一句：",
+      "options": [
+        { "text": "回家路上把这句话回放几十遍", "monster": "neihao" },
+        { "text": "下意识道歉，哪怕不是我的错", "monster": "taohao" },
+        { "text": "觉得果然和小时候一样，我总是不够好", "monster": "fudu" },
+        { "text": "想到同事从来没被这样说过", "monster": "bijiao" }
+      ]
+    },
+    {
+      "q": "刷社交平台的时候，你通常会：",
+      "options": [
+        { "text": "越刷越焦虑，觉得自己落后了", "monster": "bijiao" },
+        { "text": "发了一条动态，反复看有没有人点赞", "monster": "taohao" },
+        { "text": "草稿改了十几遍，最后还是没发", "monster": "wanmei" },
+        { "text": "看到一句话，联想出一整晚的剧情", "monster": "neihao" }
+      ]
+    },
+    {
+      "q": "你最怕听到哪句话？",
+      "options": [
+        { "text": "“你怎么连这都做不好”", "monster": "wanmei" },
+        { "text": "“你看看人家”", "monster": "bijiao" },
+        { "text": "“你让我很失望”", "monster": "taohao" },
+        { "text": "“我都是为你好”", "monster": "fudu" }
+      ]
+    },
+    {
+      "q": "做决定的时候，你：",
+      "options": [
+        { "text": "列了无数利弊，迟迟定不下来", "monster": "neihao" },
+        { "text": "先问问别人希望我怎么选", "monster": "taohao" },
+        { "text": "会想“我爸妈会同意吗”", "monster": "fudu" },
+        { "text": "要等到有百分百把握才行动", "monster": "wanmei" }
+      ]
+    },
+    {
+      "q": "收到一句夸奖，你心里想的是：",
+      "options": [
+        { "text": "其实还有很多地方没做好", "monster": "wanmei" },
+        { "text": "他是不是只是客气一下", "monster": "neihao" },
+        { "text": "比起某某，我还差得远", "monster": "bijiao" },
+        { "text": "太好了，没有让人失望", "monster": "taohao" }
+      ]
+    },
+    {
+      "q": "和家人吵架之后，你最常出现的状态是：",
+      "options": [
+        { "text": "他们说的话在脑子里循环好几天", "monster": "fudu" },
+        { "text": "主动去道歉，只想赶紧恢复和平", "monster": "taohao" },
+        { "text": "一遍遍复盘自己哪句话说错了", "monster": "neihao" },
+        { "text": "又想起被拿来和“别人家的孩子”比", "monster": "bijiao" }
+      ]
+    },
+    {
+      "q": "如果给自己放一天假，你会：",
+      "options": [
+        { "text": "有点内疚，觉得应该做点有意义的事", "monster": "wanmei" },
+        { "text": "躺在家里，却一直在想有没有浪费时间", "monster": "neihao" },
+        { "text": "看到别人假期过得更精彩，有点失落", "monster": "bijiao" },
+        { "text": "突然想起小时候玩一会儿就会被说", "monster": "fudu" }
+      ]
+    }
+  ]
+}
